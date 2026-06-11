@@ -1,0 +1,17 @@
+dn: ou=users,dc=alcasar,dc=lan
+objectClass: organizationalUnit
+ou: users
+
+dn: uid=eleve1,ou=users,dc=alcasar,dc=lan
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: eleve1
+sn: Eleve
+givenName: Un
+cn: Un Eleve
+uidNumber: 1001
+gidNumber: 1001
+homeDirectory: /home/eleve1
+loginShell: /bin/bash
+userPassword: x
